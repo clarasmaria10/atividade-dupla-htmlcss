@@ -41,7 +41,7 @@ def sobre():
 
 @app.route('/parceiros')
 def parceiros():
-    return render_template('parceiros.hmtl')
+    return render_template('parceiros.html')
 
 if __name__ == "__main__":
     app.run(debug=True)
