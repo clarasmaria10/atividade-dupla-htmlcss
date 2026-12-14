@@ -1,12 +1,60 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../static/index.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patas &amp; Carinho — Home</title>
+    <link rel="stylesheet" href="../static/index.css" />
 </head>
 <body>
-    
+    <header class="topo">
+        <div class="container nav-conteudo">
+            <a class="marca" href="/">Patas &amp; Carinho</a>
+            <nav class="menu">
+                <a href="/" class="ativo">Home</a>
+                <a href="/servicos">Serviços</a>
+                <a href="/sobre">Sobre nós</a>
+                <a href="/parceiros">Nossos parceiros</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+    <section class="hero">
+        <div class="hero-texto">
+            <span class="etiqueta">Pet Shop &amp; Cuidado Animal</span>
+            <h1>Tudo o que o seu pet precisa, com carinho de verdade.</h1>
+            <p>
+            Cuidamos de cães e gatos com atenção, higiene e profissionais dedicados
+            ao bem-estar de cada animal.
+            </p>
+        <div class="acoes">
+            <a href="/servicos" class="btn-primario">Ver serviços</a>
+            <a href="/sobre" class="btn-secundario">Conheça a loja</a>
+        </div>
+        </div>
+    </section>
+
+    <section class="destaques">
+        <article class="card">
+            <h2>Atendimento humano e seguro</h2>
+            <p>Ambiente calmo, limpo e preparado para reduzir o estresse do seu pet.</p>
+        </article>
+        <article class="card">
+            <h2>Serviços completos</h2>
+            <p>Do banho e tosa ao acompanhamento para o dia a dia do seu companheiro.</p>
+        </article>
+        <article class="card">
+            <h2>Parcerias de confiança</h2>
+            <p>Trabalhamos com marcas e parceiros focados em qualidade e nutrição.</p>
+        </article>
+    </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+        <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
+        </div>
+    </footer>
 </body>
 </html>

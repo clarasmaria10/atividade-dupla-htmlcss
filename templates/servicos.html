@@ -1,12 +1,50 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../static/servicos.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patas &amp; Carinho — Serviços</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='servicos.css') }}" />
 </head>
 <body>
-    
+    <header class="topo">
+        <div class="container nav-conteudo">
+            <a class="marca" href="/">Patas &amp; Carinho</a>
+            <nav class="menu">
+                <a href="/">Home</a>
+                <a href="/servicos" class="ativo">Serviços</a>
+                <a href="/sobre">Sobre nós</a>
+                <a href="/parceiros">Nossos parceiros</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="cabecalho-pagina">
+            <h1>Nossos Serviços</h1>
+            <p>Confira os cuidados disponíveis para deixar seu pet saudável e feliz.</p>
+        </section>
+
+        <section class="grade-servicos">
+                {% for servico in servicos %}
+                <article class="servico-card">
+                    <img
+                    src="{{ url_for('static', filename=servico.imagem) }}"
+                    alt="{{ servico.nome }}"
+                />
+                <div class="servico-corpo">
+                    <h2>{{ servico.nome }}</h2>
+                    <p>{{ servico.descricao }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
+        </div>
+    </footer>
 </body>
 </html>
