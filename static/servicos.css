@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf7f2;
+    color: #222222;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.topo {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6dfd5;
+    padding: 16px 0;
+}
+
+.nav-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.marca {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1f6f5c;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #444444;
+    font-weight: 500;
+}
+
+.menu a.ativo,
+.menu a:hover {
+    color: #1f6f5c;
+}
+
+.cabecalho-pagina {
+    padding: 36px 0 24px;
+}
+
+.cabecalho-pagina h1 {
+    font-size: 2rem;
+    color: #1f6f5c;
+    margin-bottom: 8px;
+}
+
+.cabecalho-pagina p {
+    color: #444444;
+}
+
+.grade-servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 44px;
+}
+
+.servico-card {
+    background-color: #ffffff;
+    border: 1px solid #e6dfd5;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+.servico-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    background-color: #e9e4dc;
+}
+
+.servico-corpo {
+    padding: 20px;
+}
+
+.servico-corpo h2 {
+    font-size: 1.2rem;
+    color: #1f6f5c;
+    margin-bottom: 8px;
+}
+
+.servico-corpo p {
+    color: #333333;
+    font-size: 0.96rem;
+}
+
+.rodape {
+    background-color: #ffffff;
+    border-top: 1px solid #e6dfd5;
+    padding: 20px 0;
+    text-align: center;
+    color: #666666;
+    font-size: 0.9rem;
+}
