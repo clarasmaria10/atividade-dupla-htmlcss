@@ -20,12 +20,12 @@ def servicos():
         {
             "nome": "Banho e Tosa",
             "descricao": "Banho quentinho, secagem cuidadosa e tosa higiênica ou na tesoura.",
-            "imagem": "img/banho.jpg",
+            "imagem": "img/banhoetosa.jpg",
         },
         {
             "nome": "Consulta Veterinária",
             "descricao": "Acompanhamento de rotina, check-up e orientações de saúde.",
-            "imagem": "img/veterinario.jpg",
+            "imagem": "img/consulta-veterinaria.jpg",
         },
         {
             "nome": "Creche e Hospedagem",
